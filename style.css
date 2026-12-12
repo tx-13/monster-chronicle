@@ -144,3 +144,5 @@ main.combat962 .battle962>.arena962{position:absolute!important;inset:0!importan
 @media(orientation:landscape) and (max-height:650px){main.combat962 .battle962>.arena962{width:62%!important;right:auto!important}.arenaHint962{top:24%}.range962{top:31%}}
 
 .expMembers9622{display:flex;gap:8px;overflow-x:auto}.expMembers9622 button{min-width:90px;flex:1;display:flex;flex-direction:column;align-items:center}.expMembers9622 .art9621{width:74px;height:74px}.expActions9622{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.expReply9622{min-height:3em;padding:10px;background:#26352d;border-radius:8px}
+
+.train9623 button{margin:3px;min-height:36px}.trainGrid9623{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:10px 0}.trainCell9623{padding:8px;background:#303b48;border:1px solid #647184;border-radius:8px;min-width:0}.trainCell9623 label{display:flex;align-items:center;gap:6px}.trainCell9623 small{display:block;margin-top:4px}.trainCell9623 input[type=number]{width:100%;margin-top:5px;box-sizing:border-box}.trainCell9623 input[type=checkbox]{width:20px;height:20px;flex:none}.train9623 details p{margin:4px 0}
