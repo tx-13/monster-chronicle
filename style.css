@@ -194,3 +194,5 @@ main.playerView6210>.screen.playerScreen6210{display:flex!important;flex-directi
 
 /* 0.9.6.2.19 */
 .tacticRow219:has([data-act="tactic219"]){grid-template-columns:.75fr 1fr 1.25fr}.tacticRow219 button{min-width:0;font-size:11px;white-space:normal}.enemyCard217.queued219{border-color:#8ac7e7;box-shadow:inset 0 0 0 1px #8ac7e7}.queued219 .targetStatus219{color:#a9def8}.foeGroup217.queued219>.actor{filter:drop-shadow(0 0 5px #8ac7e7)}
+
+.experience220 {padding:8px; margin-top:6px; border:1px solid #637083; border-radius:8px;} .experience220 p {margin:6px 0; overflow-wrap:anywhere;}
