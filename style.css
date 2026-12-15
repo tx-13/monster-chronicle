@@ -227,3 +227,5 @@ main#app.base225>nav{position:absolute!important;bottom:0;left:0;right:0;z-index
 
 /* 227 resident routine details */
 .clock227{white-space:nowrap;font-variant-numeric:tabular-nums;color:#d8c6a5;font-size:10px}.baseTitle225{flex-wrap:wrap;gap:4px}.lifeInfo227{display:grid;gap:7px}.lifeMeter227{display:grid;grid-template-columns:4.5em minmax(60px,1fr) 4em;align-items:center;gap:6px}.lifeMeter227 progress{width:100%;height:9px;accent-color:#b7ab86}.lifeMeter227 small:last-child{text-align:right;font-variant-numeric:tabular-nums}
+/* v231 resident directory */
+.overlay96 .search231,.overlay96 .job231,.overlay96 .given231,.overlay96 .family231{box-sizing:border-box;width:100%;padding:9px;margin:4px 0;color:inherit;background:#263128;border:1px solid #84917d;border-radius:6px;font:inherit}.overlay96 .results231{display:grid;gap:5px;margin-top:8px}.overlay96 .results231 button{text-align:left}.resHUD225 .directory231{width:100%;font-size:11px}
